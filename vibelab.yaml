@@ -1,5 +1,6 @@
 # PICO Vibe Lab release configuration
 app:
+  id: "7722763319752310803"
   name: "圣诞空间：元素觉醒"
   slogan: "感知真实地面墙面，指尖搓出火球冰球、挥臂甩腕指哪打哪，让现实房间燃起冰晶熔岩与天花板雷暴！"
   description: |
