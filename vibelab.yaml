@@ -1,0 +1,40 @@
+# PICO Vibe Lab release configuration
+app:
+  name: "圣诞空间：元素觉醒"
+  slogan: "感知真实地面墙面，指尖搓出火球冰球、挥臂甩腕指哪打哪，让现实房间燃起冰晶熔岩与天花板雷暴！"
+  description: |
+    《圣诞空间：元素觉醒》是一款基于真实空间感知的真手势 MR 魔法作品（PICO Spatial SDK + Plane/Mesh Tracking + Mixed Reality 彩色透视），参加「圣诞空间奇境」征集赛。
+    【真实物理空间贴合】
+    1. 启动后通过 PlaneTrackingManager 与 MeshTrackingManager 实时感知真实地面、墙面、天花板、桌面与房间空间网格；感知到的房间轮廓以低亮度青/紫霓虹线框叠加在真实透视画面上，面板实时显示平面数量与高度基准。
+    2. 所有特效不再悬空摆放：地面法阵、墙面法阵、圣诞树与魔晶都锚定在对应真实平面；火球/冰球与感知平面做射线求交，命中真实墙面或地面后在该真实接触点沿表面法线生长熔岩火柱或霜华冰晶簇，未命中真实平面不在半空留下贴图。
+    3. 双手融合的星界黑洞用真实墙面射线约束距离，悬停于真实房间内部；雷云贴合真实天花板高度，闪电从雷云劈向真实地面、墙面或真实魔晶。
+    【手势与手臂运动方向释放】
+    4. 左冰右火：拇指食指捏合在食指尖搓球蓄力；释放方向实时由手臂运动位移历史（约0.22秒窗口）与食指/前臂朝向计算——挥臂甩腕时以运动速度方向为主导，缓慢松手或前推时沿前臂与食指指向发射，蓄力全程显示实时轨迹点与预判落点环。
+    【玩法与内容】
+    5. 元素相克净化：真实地面烈焰魔核（红核怕冰）、真实墙面极寒霜核（蓝核怕火）、桌面/地面星界棱镜；净化三核触发圣诞星降庆典、烟花、八音盒 BGM 与原创合成音效。
+    6. 支持手势施法、空间点按/射线点按魔晶、右侧法术控制台一键演示、全部原生 SpatialUI 控件与 3D 实体 Accessibility 操作；面板可一键收起，支持恢复现实原貌与开关空间网格描边。
+  tags:
+    - vibelab_server_vibe_app_tag_action_shooter
+  category: game
+  icon: assets/icon.jpg
+  landscape: assets/landscape.jpg
+  detail_images:
+    - assets/detail-1.jpg
+    - assets/detail-2.jpg
+    - assets/detail-3.jpg
+    - assets/detail-4.jpg
+  videos: []
+version:
+  name: "1.0.0"
+  notes: "参加「圣诞空间奇境」征集赛！全新真实空间感知版本：平面/网格追踪锚定地面墙面等真实表面、命中检测贴合表面法线生长冰晶与熔岩、挥臂与手势方向决定释放弹道并显示实时轨迹预览、真实天花板雷暴与星界黑洞。"
+  review_notes: "Mixed 混合透视舞台（stage.style=1, immersion=0），首次启动请授予手部追踪与空间数据权限（SPATIAL_DATA）。真机手势：左冰右火捏合搓球，朝目标挥臂甩腕松手即沿手臂运动方向释放，缓慢松手则沿前臂与食指指向发射；双手靠近融合后张开释放星界奇点。无手势环境可点右侧「真实空间法术台」的「搓火球·激发」「搓冰球·激发」「融合星界奇点」体验完整流程，或点按场景中的魔晶。未获得空间数据时自动以透视基准高度回退并如实显示状态。"
+build:
+  repo_url: "https://github.com/bcfpvmaster-byte/element-realm-xmas"
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: Trae CLI
+  ai_model: DeepSeek-V4.1-Flash-1214
+  features:
+    - hand_tracking
+    - mixed_reality
+  teammates: []
